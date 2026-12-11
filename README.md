@@ -61,13 +61,12 @@ The system integrates with **Microsoft Power BI** located in the `powerbi-dashbo
 
 ## Technologies Used
 
-| Category | Technology |
-|---|---|
-| Frontend & Backend | Visual Basic (VB.NET) |
-| Hardware Integration & SDK | DigitalPersona U.are.U 4500 Fingerprint Reader |
-| Hardware Integration & SDK | DigitalPersona SDK (`digital-persona-sdk.rar`) |
-| Database | SQL Server |
-| Analytics | Microsoft Power BI |
+| **Category**               | **Technology** |
+|----------------------------|----------------|
+| Frontend & Backend         | Visual Basic (VB.NET) |
+| Hardware Integration & SDK | DigitalPersona U.are.U 4500 Fingerprint Reader, DigitalPersona SDK (`digital-persona-sdk.rar`) |
+| Database                   | SQL Server |
+| Analytics                  | Microsoft Power BI |
 
 ---
 
